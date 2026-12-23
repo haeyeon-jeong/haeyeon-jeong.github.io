@@ -1,0 +1,18 @@
+[
+  {
+    "group": "Programming & Analytics",
+    "skills": ["Python", "R", "SQL / PL/SQL", "pandas", "scikit-learn"]
+  },
+  {
+    "group": "Business Intelligence",
+    "skills": ["Tableau", "Power BI", "Excel", "Gephi", "Streamlit"]
+  },
+  {
+    "group": "Databases & Cloud",
+    "skills": ["Oracle Database", "MySQL", "MongoDB", "Neo4j", "AWS", "Databricks (Foundational)"]
+  },
+  {
+    "group": "Enterprise Systems & Collaboration",
+    "skills": ["Oracle ERP", "SuccessFactors", "Git/GitHub", "Jira", "Confluence", "Miro"]
+  }
+]

@@ -1,0 +1,95 @@
+
+[
+  {
+    "company": "The George Washington University",
+    "location": "Washington, DC",
+    "period": "Sep 2025 – May 2026",
+    "roles": [
+      {
+        "title": "Graduate Instructional Assistant",
+        "unit": "Data Science for All (DATS 1001)",
+        "period": "Sep 2025 – May 2026",
+        "summary": "Assisted undergraduate students with R programming, statistics, data analysis, and visualization.",
+        "bullets": [
+          "Supported 60+ students through weekly office hours and assignment reviews.",
+          "Used and modified Python scripts to automate assignment validation and flag errors."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "Korea Innovation Center Washington DC",
+    "location": "Vienna, VA",
+    "period": "May 2025 – Jul 2025",
+    "roles": [
+      {
+        "title": "Tech Frontier Program Intern",
+        "period": "May 2025 – Jul 2025",
+        "summary": "Supported U.S. market research and customer discovery for eight Korean technology startups.",
+        "bullets": [
+          "Researched startup business models, technologies, and U.S. market opportunities.",
+          "Facilitated customer discovery discussions and bilingual communication among founders, mentors, and industry experts."
+        ]
+      }
+    ]
+  },
+  {
+    "company": "LG CNS",
+    "location": "Seoul, South Korea",
+    "period": "Jul 2010 – Aug 2024",
+    "website": "https://www.lgcns.com/en",
+    "roles": [
+      {
+        "title": "Business Planning Professional",
+        "unit": "Cloud Business Unit",
+        "period": "Jan 2022 – Aug 2024",
+        "summary": "Supported cloud business strategy, planning, and KPI management for a business unit with approximately $900M in annual revenue, as well as Google Cloud partnership management.",
+        "bullets": [],
+        "groups": [
+          {
+            "heading": "Cloud Business Strategy & Planning",
+            "bullets": [
+              "Supported annual business planning, strategic initiatives, KPI tracking, and competitor analysis across six business groups.",
+              "Consolidated monthly business performance data, reviewed financial forecasts, and analyzed variances.",
+              "Analyzed workforce utilization and staffing forecasts. Defined requirements and designed the UI for a dashboard combining employee certifications and project experience.",
+              "Replaced a month-long Excel-based data collection process with direct data entry for 2,000+ systems across nine LG affiliates and developed Tableau dashboards using custom SQL."
+            ]
+          },
+          {
+            "heading": "Google Cloud Partnership Management",
+            "bullets": [
+              "Tracked cloud consumption, contracts, deal registrations, partner funding, and rebates.",
+              "Coordinated quarterly business reviews (QBRs), partner specializations, and MSP recertification.",
+              "Supported joint marketing and customer events, including Google Cloud Summit Seoul 2024, and contributed to acquiring three new enterprise accounts in H1 2024."
+            ]
+          }
+        ]
+      },
+      {
+        "title": "R&D Specialist",
+        "unit": "Information Technology Research Center",
+        "period": "Jul 2018 – Dec 2021",
+        "summary": "Researched emerging technologies and evaluated startup partnership opportunities to support open innovation.",
+        "bullets": [
+          "Evaluated 100+ technology vendors and startups across AI, cloud computing, data platforms, and automation.",
+          "Coordinated 10+ PoCs with technology partners, including Databricks, Snowflake, and H2O.ai, assessing technical capabilities and integration feasibility.",
+          "Reviewed startup opportunities introduced by LG Technology Ventures and FuturePlay and developed startup investment processes and guidelines.",
+          "Coordinated Agile product development workshops with Slalom for the internal Innovation Studio."
+        ]
+      },
+      {
+        "title": "Enterprise Solution Analyst",
+        "unit": "LG Electronics Business Unit",
+        "period": "Jul 2010 – Jul 2018",
+        "summary": "Developed and maintained enterprise HR applications, data integrations, and an IT resource management system for LG Electronics.",
+        "bullets": [
+          "Developed and maintained Oracle ERP HR applications. Administered SuccessFactors performance evaluations for approximately 30,000 office employees in South Korea.",
+          "Built SQL and PL/SQL batch processes and interfaces for evaluation and training data, configured ad hoc reports, and resolved data discrepancies.",
+          "Gathered business requirements, prepared functional specifications and test cases, coordinated UAT, and supported ERP roll-ins for 10+ LG Electronics subsidiaries.",
+          "Maintained and enhanced an IT resource management system using a low-code platform.",
+          "Prepared and reviewed monthly project revenue, cost, and operating profit forecasts."
+        ]
+      }
+    ]
+  }
+]
