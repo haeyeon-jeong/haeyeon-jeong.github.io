@@ -1,0 +1,41 @@
+
+{
+  "name": "Haeyeon Jeong",
+  "headline": "Data Analytics · Business Intelligence · Data Engineering",
+  "location": "Northern Virginia, Washington, DC Metro Area",
+  "photo": "images/haeyeonjp.png",
+  "previewImage": "https://haeyeon-jeong.github.io/images/preview.png",
+  "about": [
+    "My background is in enterprise IT, business planning, and data analytics. I spent over 10 years at LG CNS, an IT services company within LG Group, working in enterprise application development, technology research, and cloud business planning.",
+    "I started my career working with Oracle ERP, SQL, and data integration. My interest in emerging technologies led me to technology research, where I evaluated over 100 vendors and startups and coordinated more than 10 proof-of-concept (PoC) projects with technology partners across AI, cloud computing, and data platforms. I later joined the Cloud Business Unit to better understand the cloud industry and develop my business planning skills, working on strategic planning, KPI tracking, and Tableau dashboards.",
+    "I wanted to work more directly with data and technology, moving beyond Excel-based reporting into data visualization and predictive analytics. This led me to pursue an M.S. in Data Science at The George Washington University, which I completed in May 2026. My graduate projects covered machine learning, natural language processing, and data visualization. I also won 1st Prize in the Graduate Track at the 2026 GWU Data Visualization Competition."
+  ],
+  "contacts": {
+    "Email": "mailto:haeyeonjennie.jeong@gmail.com",
+    "LinkedIn": "https://linkedin.com/in/haeyeonjeong",
+    "GitHub": "https://github.com/haeyeon-jeong"
+  },
+  "education": [
+    {
+      "school": "The George Washington University",
+      "location": "Washington, DC",
+      "degree": "M.S. in Data Science",
+      "date": "May 2026",
+      "details": [
+        "GPA: 3.91/4.0",
+        "Dean’s Award Fellowship"
+      ],
+      "award": "1st Prize, Graduate Track · 2026 GWU Data Visualization Competition",
+      "awardUrl": "https://libguides.gwu.edu/love-data-week/data-viz-2026",
+      "logo": "images/gwu_logo.png"
+    },
+    {
+      "school": "Sogang University",
+      "location": "Seoul, South Korea",
+      "degree": "B.B.A. in Business Administration · B.A. in Chinese Culture",
+      "date": "Aug 2010",
+      "details": [],
+      "logo": "images/sogang_logo.png"
+    }
+  ]
+}

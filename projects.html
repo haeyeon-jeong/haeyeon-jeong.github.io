@@ -1,187 +1,65 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Experience | Haeyeon Jeong</title>
-<link rel="stylesheet" href="css/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>All Projects | Haeyeon Jeong</title>
+  <meta name="description" content="Data analytics, forecasting, machine learning, cloud and visualization projects.">
+  <link rel="canonical" href="https://haeyeon-jeong.github.io/projects.html">
+  <meta property="og:title" content="All Projects | Haeyeon Jeong">
+  <meta property="og:description" content="Data analytics, forecasting, machine learning, cloud and visualization projects.">
+  <meta property="og:url" content="https://haeyeon-jeong.github.io/projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://haeyeon-jeong.github.io/images/preview.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
 </head>
-
 <body>
-
-<header>
-<h1>Hi, I'm Haeyeon Jeong</h1>
-<p>Data Analyst | Data Science Graduate | Bridging Technology & Business</p>
-
-<nav>
-<a href="index.html">About</a>
-<a href="experience.html">Experience</a>
-<a href="projects.html" class="active">Projects</a>
-<a href="skills.html">Skills</a>
-</nav>
-</header>
-
-<main>
-
-<h2>Projects</h2>
-
-<!-- FILTER BUTTONS -->
-<div class="filter-container">
-<button class="filter-btn active" onclick="filterProjects('all', this)">All</button>
-<button class="filter-btn" onclick="filterProjects('ml', this)">Machine Learning</button>
-<button class="filter-btn" onclick="filterProjects('nlp', this)">NLP</button>
-<button class="filter-btn" onclick="filterProjects('finance', this)">Finance</button>
-<button class="filter-btn" onclick="filterProjects('viz', this)">Visualization</button>
-<button class="filter-btn" onclick="filterProjects('cloud', this)">Cloud</button>
-</div>
-
-
-<!-- PROJECT GRID -->
-<div class="project-grid">
-
-<!-- PROJECT -->
-<div class="project-card ml nlp finance">
-<h3>Tesla Stock Forecasting</h3>
-<p>
-Forecasted Tesla stock prices using lag-based time-series features and NLP signals extracted from self-scraped news articles.
-</p>
-<div class="tags">Python • Time Series • NLP • TF-IDF • VADER</div>
-<div class="project-links">
-<a href="https://github.com/haeyeon-jeong/tesla-stock-price-prediction" target="_blank">
-GitHub
-</a>
-</div>
-</div>
-
-<div class="project-card finance viz">
-<h3>Financial Trade Reconciliation & Analytics</h3>
-<p>
-Analyzed synthetic financial trade data to identify data quality issues, reconcile position changes, and investigate trading discrepancies.
-</p>
-<div class="tags">Python • Pandas • Data Cleaning • Financial Analytics • Visualization</div>
-<div class="project-links">
-<a href="https://github.com/haeyeon-jeong/financial-trade-reconciliation" target="_blank">
-GitHub
-</a>
-</div>
-</div>
-  
-<div class="project-card ml cloud">
-<h3>Appendicitis Risk Prediction</h3>
-<p>End-to-end ML pipeline using AWS for healthcare prediction modeling.</p>
-<div class="tags">Python • AWS • ML • Cloud</div>
-<div class="project-links">
-<a href="https://github.com/haeyeon-jeong/aws-appendicitis-prediction" target="_blank">GitHub</a>
-</div>
-</div>
-
-<!-- PROJECT -->
-<div class="project-card nlp">
-<h3>Threads vs Twitter Review Analysis</h3>
-<p>Compared user sentiment and discussion topics across Threads and Twitter using NLP techniques.
-</p>
-<div class="tags">Python • NLP • BERT</div>
-<div class="project-links">
-<a href="https://github.com/haeyeon-jeong/nlp-threads-twitter-reviews" target="_blank">GitHub</a>
-</div>
-</div>
-
-<!-- PROJECT -->
-<div class="project-card viz">
-<h3>Sustainable Exchange Impact Analytics</h3>
-<p>Award-winning Tableau dashboard analyzing participation patterns and environmental impact of campus clothing exchanges.
-</p>
-<div class="tags">Tableau • Visualization</div>
-<div class="project-links">
-<a href="https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/TheLoopClothingExchange/Temporal" target="_blank">View Dashboard</a>
-</div>
-</div>
-  
-<!-- PROJECT -->
-<div class="project-card viz">
-<h3>Bird Flu & Egg Price Analysis</h3>
-<p>
-Analyzed U.S. egg price volatility (2022–2025) by combining outbreak data and pricing trends to uncover key drivers of market instability.
-</p>
-<div class="tags">Tableau • Data Visualization • Time Series</div>
-<div class="project-links">
-<a href="https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/BreakingtheShellVisualizingBirdFluandEggPrices2022-2025/Intro" target="_blank">View Dashboard</a>
-</div>
-</div>
-  
-<!-- PROJECT -->
-<div class="project-card viz">
-<h3>Halloween Trend Analysis</h3>
-<p>Visualization project exploring time-based trends.</p>
-<div class="tags">Tableau • Viz</div>
-<div class="project-links">
-<a href="https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/HalloweenTrick-or-TreatAnalysis_17738656792740/Dash_Yearly" target="_blank">View Dashboard</a>
-</div>
-</div>
-  
-<!-- PROJECT -->
-<div class="project-card ml">
-<h3>Mental Health Risk Prediction</h3>
-<p>Developed machine learning models to predict mental health outcomes using a dataset of 292K survey responses.
-</p>
-<div class="tags">Python • ML • Scikit-learn</div>
-<div class="project-links">
-<a href="https://github.com/haeyeon-jeong/mental_health_analysis" target="_blank">GitHub</a>
-</div>
-</div>
-  
-<!-- PROJECT -->
-<div class="project-card ml">
-<h3>Instacart Customer Behavior Analysis</h3>
-<p>
-Analyzed large-scale grocery transaction data to identify customer purchasing patterns and build predictive models for user behavior and product demand.
-</p>
-<div class="tags">Python • ML</div>
-<div class="project-links">
-<a href="https://github.com/haeyeon-jeong/instacart_customer_behavior" target="_blank">
-GitHub
-</a>
-</div>
-</div>
-  
-<!-- PROJECT -->
-<div class="project-card ml">
-<h3>Used Car Price Prediction</h3>
-<p>
-Performed exploratory data analysis (EDA) and built machine learning models in <strong>R</strong> to predict used car prices and analyze key factors such as mileage, age, and engine power.
-</p>
-<div class="tags">R • EDA • Machine Learning • Decision Tree</div>
-<div class="project-links">
-<a href="https://github.com/haeyeon-jeong/usedcar-price-prediction" target="_blank">
-GitHub
-</a>
-</div>
-</div>
-</div> <!-- project-grid -->
-  
-</main>
-
-<script>
-function filterProjects(category, btn) {
-    const cards = document.querySelectorAll(".project-card");
-    const buttons = document.querySelectorAll(".filter-btn");
-
-    cards.forEach(card => {
-        if (category === "all") {
-            card.style.display = "";
-        } else {
-            if (card.classList.contains(category)) {
-                card.style.display = "";
-            } else {
-                card.style.display = "none";
-            }
-        }
-    });
-
-    buttons.forEach(b => b.classList.remove("active"));
-    btn.classList.add("active");
-}
-</script>
-
+  <a class="skip-link" href="#main">Skip to content</a><header class="site-header"><div class="nav-inner"><a class="brand" href="index.html">Haeyeon Jeong</a><nav aria-label="Main navigation"><a href="index.html#about-me">About</a><a href="projects.html" aria-current="page">Projects</a><a href="index.html#experience">Experience</a><a href="index.html#skills">Skills</a><a href="index.html#education">Education</a><a href="index.html#contact">Contact</a></nav></div></header>
+  <main id="main">
+    <div class="wrap projects-page"><div class="page-heading"><a class="back-link" href="index.html">← Home</a><h1>All Projects</h1><p>Projects in data analytics, business intelligence, machine learning, and cloud computing.</p></div>
+    <div class="project-controls" hidden><div class="filter-container" role="group" aria-label="Filter projects"><button type="button" class="filter-btn active" data-filter="all" aria-pressed="true">All</button><button type="button" class="filter-btn" data-filter="Data Analytics" aria-pressed="false">Data Analytics</button><button type="button" class="filter-btn" data-filter="BI &amp; Visualization" aria-pressed="false">BI &amp; Visualization</button><button type="button" class="filter-btn" data-filter="Forecasting" aria-pressed="false">Forecasting</button><button type="button" class="filter-btn" data-filter="Machine Learning" aria-pressed="false">Machine Learning</button><button type="button" class="filter-btn" data-filter="NLP" aria-pressed="false">NLP</button><button type="button" class="filter-btn" data-filter="Cloud &amp; Data Engineering" aria-pressed="false">Cloud &amp; Data Engineering</button></div><div class="project-filter-row"><div class="industry-control"><label for="industry-filter">Industry</label><select id="industry-filter"><option value="all">All Industries</option><option value="Agriculture &amp; Food">Agriculture &amp; Food</option><option value="Automotive">Automotive</option><option value="Finance">Finance</option><option value="Healthcare">Healthcare</option><option value="Media &amp; Technology">Media &amp; Technology</option><option value="Other">Other</option><option value="Retail">Retail</option><option value="Supply Chain &amp; Logistics">Supply Chain &amp; Logistics</option><option value="Sustainability">Sustainability</option></select></div><label class="search-label" for="project-search">Search projects</label><input id="project-search" type="search" placeholder="Search projects" autocomplete="off"></div></div>
+    <p id="project-count" class="muted project-count" role="status">12 projects</p>
+   <div class="project-grid" id="project-grid"><article class="project-card" id="delivery-forecasting-analysis" data-categories="[&quot;Data Analytics&quot;, &quot;Forecasting&quot;, &quot;Machine Learning&quot;]" data-industry="Supply Chain &amp; Logistics">
+    <div class="card-body"><p class="category">Supply Chain &amp; Logistics · Data Analytics · Forecasting · Machine Learning</p><h3>Delivery Forecasting Analysis</h3>
+    <p class="project-description">Analyzed historical delivery data using housing market indicators and weather conditions. The best model reduced MAE by 21.2% compared with the baseline over a six-month test period.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>pandas</li><li>Time Series</li><li>scikit-learn</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/delivery-forecasting-analysis" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="financial-trade-reconciliation-analytics" data-categories="[&quot;Data Analytics&quot;]" data-industry="Finance">
+    <div class="card-body"><p class="category">Finance · Data Analytics</p><h3>Financial Trade Reconciliation &amp; Analytics</h3>
+    <p class="project-description">Built Python workflows to validate synthetic trade data, reconcile trades and corporate actions, and identify position discrepancies.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>pandas</li><li>Data Validation</li><li>Data Reconciliation</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/financial-trade-reconciliation" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="sustainable-exchange-impact-analytics" data-categories="[&quot;Data Analytics&quot;, &quot;BI &amp; Visualization&quot;]" data-industry="Sustainability">
+    <div class="card-body"><p class="category">Sustainability · Data Analytics · BI &amp; Visualization</p><h3>Sustainable Exchange Impact Analytics</h3><p class="award">1st Prize, Graduate Track · 2026 GWU Data Visualization Competition</p>
+    <p class="project-description">Built a Tableau dashboard to analyze campus clothing exchange participation and estimate 31,247 kg of avoided CO₂ emissions using lifecycle assessment methods.</p><ul class="tags" aria-label="Technologies"><li>Tableau</li><li>Data Visualization</li><li>Lifecycle Assessment</li></ul><div class="project-links"><a class="project-link" href="https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/TheLoopClothingExchange/Temporal" target="_blank" rel="noopener noreferrer">View Dashboard</a></div></div>
+</article><article class="project-card" id="multimodal-misinformation-tagger" data-categories="[&quot;Machine Learning&quot;, &quot;NLP&quot;]" data-industry="Media &amp; Technology">
+    <div class="card-body"><p class="category">Media &amp; Technology · Machine Learning · NLP</p><h3>Multimodal Misinformation Tagger</h3>
+    <p class="project-description">Developed multimodal models for misinformation detection by combining text and image features, including gated fusion. Used approximately 700,000 Fakeddit samples and built a 10,000-sample external evaluation dataset through web scraping and the NYT API.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>RoBERTa</li><li>CLIP</li><li>ResNet50</li><li>AWS</li><li>Streamlit</li></ul><div class="project-links"><a class="project-link" href="files/projects/multimodal-misinformation-poster.pdf" target="_blank" rel="noopener noreferrer">View Poster</a></div></div>
+</article><article class="project-card" id="appendicitis-risk-prediction" data-categories="[&quot;Machine Learning&quot;, &quot;Cloud &amp; Data Engineering&quot;]" data-industry="Healthcare">
+    <div class="card-body"><p class="category">Healthcare · Machine Learning · Cloud &amp; Data Engineering</p><h3>Appendicitis Risk Prediction</h3>
+    <p class="project-description">Built a cloud-based machine learning workflow for pediatric appendicitis prediction using AWS S3, EC2, and IAM.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>AWS</li><li>S3</li><li>EC2</li><li>IAM</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/aws-appendicitis-prediction" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="threads-vs-twitter-review-analysis" data-categories="[&quot;Data Analytics&quot;, &quot;Machine Learning&quot;, &quot;NLP&quot;]" data-industry="Media &amp; Technology">
+    <div class="card-body"><p class="category">Media &amp; Technology · Data Analytics · Machine Learning · NLP</p><h3>Threads vs Twitter Review Analysis</h3>
+    <p class="project-description">Compared user sentiment and discussion topics across Threads and Twitter app reviews using sentiment classification and topic modeling.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>VADER</li><li>TF-IDF</li><li>DistilBERT</li><li>BERTopic</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/nlp-threads-twitter-reviews" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="tesla-stock-forecasting" data-categories="[&quot;Forecasting&quot;, &quot;Machine Learning&quot;, &quot;NLP&quot;]" data-industry="Finance">
+    <div class="card-body"><p class="category">Finance · Forecasting · Machine Learning · NLP</p><h3>Tesla Stock Forecasting</h3>
+    <p class="project-description">Compared stock forecasting models using historical market data and NLP features from news articles collected through Selenium and the New York Times API.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>Time Series</li><li>Selenium</li><li>TF-IDF</li><li>VADER</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/tesla-stock-price-prediction" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="bird-flu-egg-price-analysis" data-categories="[&quot;Data Analytics&quot;, &quot;BI &amp; Visualization&quot;]" data-industry="Agriculture &amp; Food">
+    <div class="card-body"><p class="category">Agriculture &amp; Food · Data Analytics · BI &amp; Visualization</p><h3>Bird Flu &amp; Egg Price Analysis</h3>
+    <p class="project-description">Analyzed U.S. egg price trends from 2022 to 2025 alongside bird flu outbreak data.</p><ul class="tags" aria-label="Technologies"><li>Tableau</li><li>Data Visualization</li><li>Time Series</li></ul><div class="project-links"><a class="project-link" href="https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/BreakingtheShellVisualizingBirdFluandEggPrices2022-2025/Intro" target="_blank" rel="noopener noreferrer">View Dashboard</a></div></div>
+</article><article class="project-card" id="mental-health-risk-prediction" data-categories="[&quot;Data Analytics&quot;, &quot;Machine Learning&quot;]" data-industry="Healthcare">
+    <div class="card-body"><p class="category">Healthcare · Data Analytics · Machine Learning</p><h3>Mental Health Risk Prediction</h3>
+    <p class="project-description">Analyzed approximately 292,000 survey responses and developed machine learning models to examine factors associated with growing stress.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>pandas</li><li>scikit-learn</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/mental_health_analysis" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="instacart-customer-behavior-analysis" data-categories="[&quot;Data Analytics&quot;, &quot;Machine Learning&quot;]" data-industry="Retail">
+    <div class="card-body"><p class="category">Retail · Data Analytics · Machine Learning</p><h3>Instacart Customer Behavior Analysis</h3>
+    <p class="project-description">Analyzed grocery transaction data to identify customer purchasing patterns and build predictive models for customer behavior.</p><ul class="tags" aria-label="Technologies"><li>Python</li><li>pandas</li><li>Machine Learning</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/instacart_customer_behavior" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="used-car-price-prediction" data-categories="[&quot;Data Analytics&quot;, &quot;Machine Learning&quot;]" data-industry="Automotive">
+    <div class="card-body"><p class="category">Automotive · Data Analytics · Machine Learning</p><h3>Used Car Price Prediction</h3>
+    <p class="project-description">Performed exploratory data analysis and built machine learning models in R to predict used car prices and examine influential vehicle characteristics.</p><ul class="tags" aria-label="Technologies"><li>R</li><li>EDA</li><li>Machine Learning</li><li>Decision Tree</li></ul><div class="project-links"><a class="project-link" href="https://github.com/haeyeon-jeong/usedcar-price-prediction" target="_blank" rel="noopener noreferrer">GitHub</a></div></div>
+</article><article class="project-card" id="halloween-trend-analysis" data-categories="[&quot;BI &amp; Visualization&quot;]" data-industry="Other">
+    <div class="card-body"><p class="category">Other · BI &amp; Visualization</p><h3>Halloween Trend Analysis</h3>
+    <p class="project-description">Created Tableau visualizations to explore historical Halloween trick-or-treat trends.</p><ul class="tags" aria-label="Technologies"><li>Tableau</li><li>Data Visualization</li></ul><div class="project-links"><a class="project-link" href="https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/HalloweenTrick-or-TreatAnalysis_17738656792740/Dash_Yearly" target="_blank" rel="noopener noreferrer">View Dashboard</a></div></div>
+</article></div>
+    <p id="empty-results" hidden>No projects match your search. Try another category or keyword.</p>
+    </div>
+  </main>
+  <footer class="site-footer" id="contact"><div class="wrap footer-inner"><div><h2>Contact</h2><div class="contact-links "><a class="contact-link" href="mailto:haeyeonjennie.jeong@gmail.com">Email</a><a class="contact-link" href="https://linkedin.com/in/haeyeonjeong" target="_blank" rel="noopener noreferrer">LinkedIn</a><a class="contact-link" href="https://github.com/haeyeon-jeong" target="_blank" rel="noopener noreferrer">GitHub</a></div></div><small>© 2026 Haeyeon Jeong</small></div></footer>
 </body>
 </html>

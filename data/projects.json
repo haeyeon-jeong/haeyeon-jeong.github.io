@@ -1,0 +1,219 @@
+
+[
+  {
+    "id": "delivery-forecasting-analysis",
+    "title": "Delivery Forecasting Analysis",
+    "description": "Analyzed historical delivery data using housing market indicators and weather conditions. The best model reduced MAE by 21.2% compared with the baseline over a six-month test period.",
+    "categories": ["Data Analytics", "Forecasting", "Machine Learning"],
+    "industry": "Supply Chain & Logistics",
+    "technologies": ["Python", "pandas", "Time Series", "scikit-learn"],
+    "result": "21.2% lower MAE than the baseline over a six-month test period.",
+    "featured": true,
+    "displayOrder": 10,
+    "published": true,
+    "image": "images/projects/delivery-forecasting.png",
+    "imageAlt": "Delivery forecasting results and model comparison",
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/delivery-forecasting-analysis"
+    }
+  },
+  {
+    "id": "financial-trade-reconciliation-analytics",
+    "title": "Financial Trade Reconciliation & Analytics",
+    "description": "Built Python workflows to validate synthetic trade data, reconcile trades and corporate actions, and identify position discrepancies.",
+    "categories": ["Data Analytics"],
+    "industry": "Finance",
+    "technologies": ["Python", "pandas", "Data Validation", "Data Reconciliation"],
+    "result": null,
+    "featured": true,
+    "displayOrder": 20,
+    "published": true,
+    "image": "images/projects/financial-trade-reconciliation.png",
+    "imageAlt": "Reconciliation differences by stock symbol",
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/financial-trade-reconciliation"
+    }
+  },
+  {
+    "id": "sustainable-exchange-impact-analytics",
+    "title": "Sustainable Exchange Impact Analytics",
+    "description": "Built a Tableau dashboard to analyze campus clothing exchange participation and estimate 31,247 kg of avoided CO₂ emissions using lifecycle assessment methods.",
+    "categories": ["Data Analytics", "BI & Visualization"],
+    "industry": "Sustainability",
+    "technologies": ["Tableau", "Data Visualization", "Lifecycle Assessment"],
+    "result": "Estimated 31,247 kg of avoided CO₂ emissions.",
+    "featured": true,
+    "displayOrder": 30,
+    "published": true,
+    "image": "images/projects/sustainable-exchange-tableau.png",
+    "imageAlt": "Tableau dashboard showing environmental impact metrics",
+    "award": "1st Prize, Graduate Track · 2026 GWU Data Visualization Competition",
+    "links": {
+      "dashboard": "https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/TheLoopClothingExchange/Temporal"
+    }
+  },
+  {
+    "id": "multimodal-misinformation-tagger",
+    "title": "Multimodal Misinformation Tagger",
+    "description": "Developed multimodal models for misinformation detection by combining text and image features, including gated fusion. Used approximately 700,000 Fakeddit samples and built a 10,000-sample external evaluation dataset through web scraping and the NYT API.",
+    "categories": ["Machine Learning", "NLP"],
+    "industry": "Media & Technology",
+    "technologies": ["Python", "RoBERTa", "CLIP", "ResNet50", "AWS", "Streamlit"],
+    "result": "Achieved 0.9168 Macro F1 on Fakeddit, with lower performance on external data.",
+    "featured": true,
+    "displayOrder": 40,
+    "published": true,
+    "image": "images/projects/multimodal-misinformation-pipeline.png",
+    "imageAlt": "Multimodal machine learning pipeline for text and image classification",
+    "award": null,
+    "links": {
+      "poster": "files/projects/multimodal-misinformation-poster.pdf"
+    }
+  },
+  {
+    "id": "appendicitis-risk-prediction",
+    "title": "Appendicitis Risk Prediction",
+    "description": "Built a cloud-based machine learning workflow for pediatric appendicitis prediction using AWS S3, EC2, and IAM.",
+    "categories": ["Machine Learning", "Cloud & Data Engineering"],
+    "industry": "Healthcare",
+    "technologies": ["Python", "AWS", "S3", "EC2", "IAM"],
+    "result": null,
+    "featured": true,
+    "displayOrder": 50,
+    "published": true,
+    "image": "images/projects/appendicitis-aws-architecture.png",
+    "imageAlt": "AWS architecture for appendicitis prediction",
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/aws-appendicitis-prediction"
+    }
+  },
+  {
+    "id": "threads-vs-twitter-review-analysis",
+    "title": "Threads vs Twitter Review Analysis",
+    "description": "Compared user sentiment and discussion topics across Threads and Twitter app reviews using sentiment classification and topic modeling.",
+    "categories": ["Data Analytics", "Machine Learning", "NLP"],
+    "industry": "Media & Technology",
+    "technologies": ["Python", "VADER", "TF-IDF", "DistilBERT", "BERTopic"],
+    "result": null,
+    "featured": true,
+    "displayOrder": 60,
+    "published": true,
+    "image": "images/projects/threads-twitter-sentiment.png",
+    "imageAlt": "Sentiment word cloud comparison of Threads and Twitter reviews",
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/nlp-threads-twitter-reviews"
+    }
+  },
+  {
+    "id": "tesla-stock-forecasting",
+    "title": "Tesla Stock Forecasting",
+    "description": "Compared stock forecasting models using historical market data and NLP features from news articles collected through Selenium and the New York Times API.",
+    "categories": ["Forecasting", "Machine Learning", "NLP"],
+    "industry": "Finance",
+    "technologies": ["Python", "Time Series", "Selenium", "TF-IDF", "VADER"],
+    "result": null,
+    "featured": false,
+    "displayOrder": 70,
+    "published": true,
+    "image": null,
+    "imageAlt": null,
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/tesla-stock-price-prediction"
+    }
+  },
+  {
+    "id": "bird-flu-egg-price-analysis",
+    "title": "Bird Flu & Egg Price Analysis",
+    "description": "Analyzed U.S. egg price trends from 2022 to 2025 alongside bird flu outbreak data.",
+    "categories": ["Data Analytics", "BI & Visualization"],
+    "industry": "Agriculture & Food",
+    "technologies": ["Tableau", "Data Visualization", "Time Series"],
+    "result": null,
+    "featured": false,
+    "displayOrder": 80,
+    "published": true,
+    "image": null,
+    "imageAlt": null,
+    "award": null,
+    "links": {
+      "dashboard": "https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/BreakingtheShellVisualizingBirdFluandEggPrices2022-2025/Intro"
+    }
+  },
+  {
+    "id": "mental-health-risk-prediction",
+    "title": "Mental Health Risk Prediction",
+    "description": "Analyzed approximately 292,000 survey responses and developed machine learning models to examine factors associated with growing stress.",
+    "categories": ["Data Analytics", "Machine Learning"],
+    "industry": "Healthcare",
+    "technologies": ["Python", "pandas", "scikit-learn"],
+    "result": null,
+    "featured": false,
+    "displayOrder": 90,
+    "published": true,
+    "image": null,
+    "imageAlt": null,
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/mental_health_analysis"
+    }
+  },
+  {
+    "id": "instacart-customer-behavior-analysis",
+    "title": "Instacart Customer Behavior Analysis",
+    "description": "Analyzed grocery transaction data to identify customer purchasing patterns and build predictive models for customer behavior.",
+    "categories": ["Data Analytics", "Machine Learning"],
+    "industry": "Retail",
+    "technologies": ["Python", "pandas", "Machine Learning"],
+    "result": null,
+    "featured": false,
+    "displayOrder": 100,
+    "published": true,
+    "image": null,
+    "imageAlt": null,
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/instacart_customer_behavior"
+    }
+  },
+  {
+    "id": "used-car-price-prediction",
+    "title": "Used Car Price Prediction",
+    "description": "Performed exploratory data analysis and built machine learning models in R to predict used car prices and examine influential vehicle characteristics.",
+    "categories": ["Data Analytics", "Machine Learning"],
+    "industry": "Automotive",
+    "technologies": ["R", "EDA", "Machine Learning", "Decision Tree"],
+    "result": null,
+    "featured": false,
+    "displayOrder": 110,
+    "published": true,
+    "image": null,
+    "imageAlt": null,
+    "award": null,
+    "links": {
+      "github": "https://github.com/haeyeon-jeong/usedcar-price-prediction"
+    }
+  },
+  {
+    "id": "halloween-trend-analysis",
+    "title": "Halloween Trend Analysis",
+    "description": "Created Tableau visualizations to explore historical Halloween trick-or-treat trends.",
+    "categories": ["BI & Visualization"],
+    "industry": "Other",
+    "technologies": ["Tableau", "Data Visualization"],
+    "result": null,
+    "featured": false,
+    "displayOrder": 120,
+    "published": true,
+    "image": null,
+    "imageAlt": null,
+    "award": null,
+    "links": {
+      "dashboard": "https://public.tableau.com/app/profile/haeyeon.jeong1035/viz/HalloweenTrick-or-TreatAnalysis_17738656792740/Dash_Yearly"
+    }
+  }
+]
